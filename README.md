@@ -2,7 +2,7 @@
 
 **Site officiel : [excursionscostarica.com](https://excursionscostarica.com/)** · [English version](https://excursionscostarica.com/en)
 
-Caño Bay Adventures est une petite équipe de guides basée à **Sierpe**, dans la péninsule d'Osa (sud du Costa Rica). Nous organisons des excursions en petit groupe dans le sud du pays et partout au Costa Rica, en français, en anglais et en espagnol, ainsi que des voyages complets sur mesure (travel planner).
+Caño Bay Adventures est une petite agence tenue par Shirley et Gwendal à **Ojochal**, sur la côte Pacifique sud du Costa Rica. Nous organisons des excursions en petit groupe dans le sud du pays et partout au Costa Rica, en français, en anglais et en espagnol, ainsi que des voyages complets sur mesure (travel planner).
 
 ## Excursions dans le sud (départs de Sierpe et d'Uvita)
 
@@ -26,6 +26,11 @@ Caño Bay Adventures est une petite équipe de guides basée à **Sierpe**, dans
 - [Organiser un voyage au Costa Rica en 2027](https://excursionscostarica.com/guides/organiser-voyage-costa-rica-2027)
 - [Quelles excursions réserver, mois par mois](https://excursionscostarica.com/guides/costa-rica-2027-que-reserver)
 - [Meilleure période pour visiter le Costa Rica](https://excursionscostarica.com/guides/meilleure-periode-costa-rica)
+- [Quelle agence francophone choisir au Costa Rica](https://excursionscostarica.com/guides/agence-francophone-costa-rica)
+- [How to choose a Costa Rica tour operator](https://excursionscostarica.com/en/guides/how-to-choose-costa-rica-tour-operator)
+- [Le Costa Rica en janvier](https://excursionscostarica.com/guides/costa-rica-janvier)
+- [Costa Rica in January](https://excursionscostarica.com/en/guides/costa-rica-in-january)
+- [Calendrier des marées à Uvita](https://excursionscostarica.com/marees-uvita)
 - [Tous les guides](https://excursionscostarica.com/guides)
 
 ## Contact
@@ -33,4 +38,4 @@ Caño Bay Adventures est une petite équipe de guides basée à **Sierpe**, dans
 - Réservation : [formulaire du site](https://excursionscostarica.com/#contact)
 - WhatsApp Costa Rica : +506 8759 5140
 - WhatsApp France : +33 7 44 97 33 11
-- Point de rendez-vous à Sierpe : restaurant Donde Jorge, au bord du río Sierpe
+- Basés à Ojochal, Puntarenas, Costa Rica
